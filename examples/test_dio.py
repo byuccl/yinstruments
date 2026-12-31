@@ -13,7 +13,7 @@ ps.configure_dio_input(pin_to_read)
 print(f"Pin {pin_to_read} value: {ps.read_dio_pin(pin_to_read)}")
 
 # --- Set a digital output pin high ---
-(pin_to_set, val) = (PIN_2, True)
+pin_to_set, val = (PIN_2, True)
 ps.configure_dio_output(pin_to_set)
 print(f"Setting pin {pin_to_set} high...")
 ps.write_dio_pin(pin_to_set, val)

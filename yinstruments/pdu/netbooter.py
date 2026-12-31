@@ -1,4 +1,4 @@
-""" This file contians the Netbooter class which inherits
+"""This file contians the Netbooter class which inherits
 from the PDU class.
 
 """
