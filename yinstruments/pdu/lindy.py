@@ -1,4 +1,4 @@
-"""This file contains the Lindy class which inherits from the 
+"""This file contains the Lindy class which inherits from the
 PDU class"""
 
 import subprocess
